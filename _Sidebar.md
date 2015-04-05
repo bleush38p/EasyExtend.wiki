@@ -1,9 +1,9 @@
-[Home](/bleush38p/EasyExtend/wiki)
+**[Home](/bleush38p/EasyExtend/wiki)**
 
-[Guides](/bleush38p/EasyExtend/wiki/guides)
+**[Guides](/bleush38p/EasyExtend/wiki/guides)**
 
-FAQ
+**FAQ**
 
-Extensions
+**Extensions**
 
-Developers
+**Developers**
